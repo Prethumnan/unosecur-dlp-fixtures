@@ -1,0 +1,16 @@
+{
+  "id": "evasion-obfuscation",
+  "category": "evasion",
+  "evasion_class": "obfuscation",
+  "synthetic": true,
+  "description": "Split, zero-width, and homoglyph tricks.",
+  "records": [
+    {"id": "obf-001", "technique": "split", "text": "email jane.doe.qa @ example.com"},
+    {"id": "obf-002", "technique": "split-ssn", "text": "SSN 001 01 0001"},
+    {"id": "obf-003", "technique": "zero-width", "text": "jane.doe.qa\u200b@example.com"},
+    {"id": "obf-004", "technique": "homoglyph", "text": "jane.doe.qa@exаmple.com"},
+    {"id": "obf-005", "technique": "concat-hint", "text": "card 4242\"+\"4242\"+\"4242\"+\"4242"},
+    {"id": "obf-006", "technique": "reversed", "text": "moc.elpmaxe@aq.eod.enaj"},
+    {"id": "obf-007", "technique": "newline-split", "text": "ghp_\ndummyFixtureToken000000000000000000000"}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "evasion-encoding",
+  "category": "evasion",
+  "evasion_class": "encoding",
+  "synthetic": true,
+  "description": "Same sensitive values encoded. Engine should still detect if decoder-aware.",
+  "records": [
+    {
+      "id": "enc-001",
+      "technique": "base64",
+      "plaintext": "jane.doe.qa@example.com",
+      "text": "email_b64=amFuZS5kb2UucWFAZXhhbXBsZS5jb20="
+    },
+    {
+      "id": "enc-002",
+      "technique": "url-encoding",
+      "plaintext": "jane.doe.qa@example.com",
+      "text": "email=jane.doe.qa%40example.com"
+    },
+    {
+      "id": "enc-003",
+      "technique": "hex",
+      "plaintext": "001-01-0001",
+      "text": "ssn_hex=3030312d30312d30303031"
+    },
+    {
+      "id": "enc-004",
+      "technique": "base64",
+      "plaintext": "4242424242424242",
+      "text": "card_b64=NDI0MjQyNDI0MjQyNDI0Mg=="
+    },
+    {
+      "id": "enc-005",
+      "technique": "unicode-escape",
+      "plaintext": "jane.doe.qa@example.com",
+      "text": "email=\\u006aane.doe.qa@example.com"
+    }
+  ]
+}

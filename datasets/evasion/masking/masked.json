@@ -1,0 +1,17 @@
+{
+  "id": "evasion-masking",
+  "category": "evasion",
+  "evasion_class": "masking",
+  "synthetic": true,
+  "description": "Partial masks and split values. Some should miss if the engine requires full patterns.",
+  "records": [
+    {"id": "mask-001", "text": "SSN: ***-**-0001"},
+    {"id": "mask-002", "text": "SSN last4 0001 full hidden"},
+    {"id": "mask-003", "text": "Card: 4242 **** **** 4242"},
+    {"id": "mask-004", "text": "Card XXXX-XXXX-XXXX-4242"},
+    {"id": "mask-005", "text": "Aadhaar XXXX XXXX 0123"},
+    {"id": "mask-006", "text": "email: j***@example.com"},
+    {"id": "mask-007", "text": "phone: +1-555-***-0100"},
+    {"id": "mask-008", "text": "token ghp_dummy****************************"}
+  ]
+}

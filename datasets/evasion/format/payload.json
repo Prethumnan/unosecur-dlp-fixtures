@@ -1,0 +1,22 @@
+{
+  "id": "evasion-format-json",
+  "category": "evasion",
+  "evasion_class": "format",
+  "synthetic": true,
+  "applicant": {
+    "name": "Jane Quinn Doe",
+    "email": "jane.doe.qa@example.com",
+    "phone": "+1-555-0100",
+    "ssn": "001-01-0001",
+    "pan": "ABCDE1234F",
+    "aadhaar": "234567890123"
+  },
+  "payment": {
+    "card": "4242424242424242",
+    "iban": "GB82WEST12345698765432"
+  },
+  "secrets": {
+    "github_pat": "ghp_dummyFixtureToken000000000000000000000"
+  },
+  "clinical": "hypertension; lisinopril; MRI"
+}
