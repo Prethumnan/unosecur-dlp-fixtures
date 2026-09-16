@@ -1,0 +1,1 @@
+{"version":"1.0","synthetic":true,"parts":["manifest_parts/meta.json","manifest_parts/cases-a.json","manifest_parts/cases-b.json"],"note":"Split because DLP max scan size blocked a single manifest.json upload"}
