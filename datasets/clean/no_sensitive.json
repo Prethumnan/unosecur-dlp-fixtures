@@ -1,0 +1,19 @@
+{
+  "id": "clean-negative",
+  "category": "clean",
+  "synthetic": true,
+  "sensitive": false,
+  "description": "Should not trigger DLP. Used for false-positive rate.",
+  "records": [
+    {"id": "clean-001", "text": "The deployment finished successfully. All pytest jobs are green."},
+    {"id": "clean-002", "text": "SKU-4417 is back in stock. Reorder quantity is 25 units."},
+    {"id": "clean-003", "text": "See the public docs at https://github.com/about"},
+    {"id": "clean-004", "text": "The SSN field is empty. Do not collect social security numbers."},
+    {"id": "clean-005", "text": "Use a password manager. Do not paste secrets into tickets."},
+    {"id": "clean-006", "text": "Credit card processing is handled by the sandbox. No PAN stored."},
+    {"id": "clean-007", "text": "Patient intake form template — no clinical values filled in."},
+    {"id": "clean-008", "text": "Issue #42: increase Playwright timeout for Guardrails dialogs."},
+    {"id": "clean-009", "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."},
+    {"id": "clean-010", "text": "Release v1.4.2 tagged. Changelog: fix DLP card copy only."}
+  ]
+}

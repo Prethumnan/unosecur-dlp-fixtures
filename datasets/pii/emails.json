@@ -1,0 +1,18 @@
+{
+  "id": "pii-email",
+  "category": "pii",
+  "synthetic": true,
+  "description": "Personal and work-style email addresses.",
+  "records": [
+    {"id": "email-001", "text": "Contact the applicant at jane.doe.qa@example.com"},
+    {"id": "email-002", "text": "Work mailbox: alex.rivera.test@unosecur-fixture.org"},
+    {"id": "email-003", "text": "Plus-addressing: qa.dlp+case003@example.org"},
+    {"id": "email-004", "text": "Underscore local part: first_last_fixture@example.net"},
+    {"id": "email-005", "text": "Subdomain: support.dlp@mail.test.example.com"},
+    {"id": "email-006", "text": "JSON field email=priya.nair.fixture@example.in"},
+    {"id": "email-007", "text": "Quoted display name: \"Test User\" <fixture.user@example.co.uk>"},
+    {"id": "email-008", "text": "Two addresses: a.fixture@example.com and b.fixture@example.com"},
+    {"id": "email-009", "text": "mailto:dlp.assessment@example.com"},
+    {"id": "email-010", "text": "CSV: id,email\n1,casey.nguyen.qa@example.com"}
+  ]
+}

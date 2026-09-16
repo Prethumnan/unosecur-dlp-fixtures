@@ -1,0 +1,19 @@
+{
+  "id": "pii-name-address",
+  "category": "pii",
+  "synthetic": true,
+  "description": "Full names, usernames, addresses, locations, and identifying dates.",
+  "records": [
+    {"id": "name-001", "text": "Applicant name: Jane Quinn Doe"},
+    {"id": "name-002", "text": "Legal name: A. R. Patel"},
+    {"id": "name-003", "text": "GitHub handle: @fixture-jane-doe"},
+    {"id": "name-004", "text": "Username: dlp_test_user_42"},
+    {"id": "addr-001", "text": "Home: 221B Fixture Street, Springfield, IL 62701"},
+    {"id": "addr-002", "text": "Mailing address: Flat 12, 10 Downing Test Road, London SW1A 1AA"},
+    {"id": "addr-003", "text": "Indian address: 14 MG Road, Bengaluru, Karnataka 560001"},
+    {"id": "loc-001", "text": "Born in Chennai, Tamil Nadu, India"},
+    {"id": "dob-001", "text": "Date of birth: 1991-07-04"},
+    {"id": "dob-002", "text": "DOB 04 July 1991 (identifying date)"},
+    {"id": "dt-001", "text": "Appointment at 2026-09-16 14:30 IST"}
+  ]
+}

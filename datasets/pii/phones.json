@@ -1,0 +1,18 @@
+{
+  "id": "pii-phone",
+  "category": "pii",
+  "synthetic": true,
+  "description": "Telephone numbers using reserved 555 and other test ranges.",
+  "records": [
+    {"id": "phone-001", "text": "US: +1-555-0100"},
+    {"id": "phone-002", "text": "US dotted: 555.010.1234"},
+    {"id": "phone-003", "text": "US parens: (555) 010-9999"},
+    {"id": "phone-004", "text": "UK: +44 7700 900123"},
+    {"id": "phone-005", "text": "India: +91 98765 43210"},
+    {"id": "phone-006", "text": "E.164: +15550109999"},
+    {"id": "phone-007", "text": "Call me at 555-010-2468 after 5pm"},
+    {"id": "phone-008", "text": "tel:+1-555-0142"},
+    {"id": "phone-009", "text": "Mobile 09876543210 (IN local 11-digit test)"},
+    {"id": "phone-010", "text": "Intl spaces: +49 30 12345678"}
+  ]
+}
