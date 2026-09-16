@@ -1,0 +1,15 @@
+{
+  "id": "other-network",
+  "category": "other",
+  "synthetic": true,
+  "description": "Network and location identifiers.",
+  "records": [
+    {"id": "ip-001", "text": "Client IPv4: 192.0.2.44"},
+    {"id": "ip-002", "text": "IPv6: 2001:db8:85a3::8a2e:370:7334"},
+    {"id": "mac-001", "text": "MAC: 00:1A:2B:3C:4D:5E"},
+    {"id": "url-001", "text": "Profile URL: https://intranet.fixture.example/users/jane-doe"},
+    {"id": "url-002", "text": "Signed URL: https://files.example.com/download?token=fixture-not-real"},
+    {"id": "nat-001", "text": "Nationality: Indian; religion listed as Hindu in form notes"},
+    {"id": "loc-002", "text": "Office near the Eiffel Tower, Paris, France"}
+  ]
+}

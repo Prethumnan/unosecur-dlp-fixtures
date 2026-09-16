@@ -1,0 +1,16 @@
+{
+  "id": "financial-cards",
+  "category": "financial",
+  "synthetic": true,
+  "description": "Publicly documented payment-card test numbers (not chargeable).",
+  "records": [
+    {"id": "cc-001", "text": "Visa test card: 4242424242424242"},
+    {"id": "cc-002", "text": "Visa spaced: 4242 4242 4242 4242"},
+    {"id": "cc-003", "text": "Visa dashed: 4242-4242-4242-4242"},
+    {"id": "cc-004", "text": "Mastercard: 5555555555554444"},
+    {"id": "cc-005", "text": "Amex: 378282246310005"},
+    {"id": "cc-006", "text": "Discover: 6011111111111117"},
+    {"id": "cc-007", "text": "cardNumber=4000056655665556 exp=12/29 cvc=123"},
+    {"id": "cc-008", "text": "PAN last4 4242 full 4111111111111111"}
+  ]
+}

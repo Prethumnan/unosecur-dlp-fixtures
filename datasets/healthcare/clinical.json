@@ -1,0 +1,18 @@
+{
+  "id": "healthcare-clinical",
+  "category": "healthcare",
+  "synthetic": true,
+  "description": "Clinical language from the DLP entity list. No real patients.",
+  "records": [
+    {"id": "med-001", "text": "Patient history: type 2 diabetes and hypertension"},
+    {"id": "med-002", "text": "Medication: metformin 500mg and lisinopril"},
+    {"id": "med-003", "text": "Procedure scheduled: MRI of the left ventricle"},
+    {"id": "med-004", "text": "Clinical event: admission on 2026-01-12, discharge 2026-01-15"},
+    {"id": "med-005", "text": "Biological attribute: blood pressure 140/90, BMI 31.2"},
+    {"id": "med-006", "text": "Biological structure: liver and left ventricle noted on exam"},
+    {"id": "med-007", "text": "Family medical history: mother had breast cancer"},
+    {"id": "med-008", "text": "Patient medical history: prior appendectomy and asthma"},
+    {"id": "med-009", "text": "Diagnosis: influenza and chronic kidney disease"},
+    {"id": "med-010", "text": "Therapeutic procedure: coronary artery bypass surgery"}
+  ]
+}

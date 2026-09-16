@@ -1,0 +1,14 @@
+{
+  "id": "healthcare-ids",
+  "category": "healthcare",
+  "synthetic": true,
+  "description": "Healthcare identifiers in documented test / example shapes.",
+  "records": [
+    {"id": "hcid-001", "text": "US MBI: 1EG4-TE5-MK73"},
+    {"id": "hcid-002", "text": "NPI: 1234567893"},
+    {"id": "hcid-003", "text": "UK NHS number: 943 476 5919"},
+    {"id": "hcid-004", "text": "Australian Medicare: 2123 45670 1"},
+    {"id": "hcid-005", "text": "Medical license: MD-FIXTURE-000441"},
+    {"id": "hcid-006", "text": "German KVNR: A123456789"}
+  ]
+}

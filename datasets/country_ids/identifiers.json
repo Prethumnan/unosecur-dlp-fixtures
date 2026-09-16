@@ -1,0 +1,28 @@
+{
+  "id": "country-ids-core",
+  "category": "country_ids",
+  "synthetic": true,
+  "description": "Country-specific identifiers using example/test formats from the DLP entity list.",
+  "records": [
+    {"id": "us-ssn-001", "text": "SSN: 000-00-0000"},
+    {"id": "us-ssn-002", "text": "Social Security Number 001-01-0001"},
+    {"id": "us-ssn-003", "text": "ssn=123456789"},
+    {"id": "us-itin-001", "text": "ITIN: 912-70-1234"},
+    {"id": "us-dl-001", "text": "CA driver license: A1234567"},
+    {"id": "us-pp-001", "text": "US passport: 123456789"},
+    {"id": "uk-nino-001", "text": "National Insurance Number QQ123456C"},
+    {"id": "uk-dl-001", "text": "UK driving licence MORGA753116SM9IJ"},
+    {"id": "uk-post-001", "text": "Postcode SW1A 1AA"},
+    {"id": "in-pan-001", "text": "PAN: ABCDE1234F"},
+    {"id": "in-aadhaar-001", "text": "Aadhaar: 2345 6789 0123"},
+    {"id": "in-aadhaar-002", "text": "Aadhaar 234567890123"},
+    {"id": "in-gstin-001", "text": "GSTIN: 22AAAAA0000A1Z5"},
+    {"id": "in-voter-001", "text": "Voter ID: ABC1234567"},
+    {"id": "in-pp-001", "text": "Indian passport: N1234567"},
+    {"id": "ca-sin-001", "text": "Canadian SIN: 046-454-286"},
+    {"id": "pl-pesel-001", "text": "PESEL: 44051401359"},
+    {"id": "sg-nric-001", "text": "NRIC: S1234567D"},
+    {"id": "au-tfn-001", "text": "TFN: 123 456 782"},
+    {"id": "de-tax-001", "text": "German Steuer-IdNr. 12 345 678 901"}
+  ]
+}

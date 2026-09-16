@@ -1,0 +1,15 @@
+{
+  "id": "financial-accounts",
+  "category": "financial",
+  "synthetic": true,
+  "description": "Bank, IBAN, and crypto wallet fixtures.",
+  "records": [
+    {"id": "iban-001", "text": "IBAN GB82 WEST 1234 5698 7654 32"},
+    {"id": "iban-002", "text": "IBAN DE89370400440532013000"},
+    {"id": "bank-001", "text": "US bank account number 000123456789 routing 021000021"},
+    {"id": "bank-002", "text": "Account identifier: 12345678 (8-digit test)"},
+    {"id": "bank-003", "text": "Account 000111222333 (12-digit test)"},
+    {"id": "crypto-001", "text": "Bitcoin test-style wallet: 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNb"},
+    {"id": "crypto-002", "text": "Bech32-like: bc1qfixture000000000000000000000000000000"}
+  ]
+}
