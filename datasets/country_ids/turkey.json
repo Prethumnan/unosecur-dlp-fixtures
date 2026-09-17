@@ -1,0 +1,1 @@
+{"id":"country-tr","category":"country_ids","synthetic":true,"expected_entities":["tr_tckn","tr_license_plate"],"expected_match_count":2,"records":[{"id":"country-tr-01","entity":"tr_identifiers","text":"TCKN 10000000146"},{"id":"country-tr-02","entity":"tr_identifiers","text":"Turkish plate 34 ABC 123"}]}

@@ -1,0 +1,1 @@
+{"id":"country-th","category":"country_ids","synthetic":true,"expected_entities":["th_national_id"],"expected_match_count":2,"records":[{"id":"country-th-01","entity":"th_national_id","text":"Thai National ID 1-2345-67890-12-3"},{"id":"country-th-02","entity":"th_national_id","text":"National ID 1234567890123"}]}
