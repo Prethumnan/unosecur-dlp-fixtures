@@ -1,0 +1,1 @@
+{"id":"country-se","category":"country_ids","synthetic":true,"expected_entities":["se_personnummer","se_organisationsnummer"],"expected_match_count":2,"records":[{"id":"country-se-01","entity":"se_identifiers","text":"Personnummer 19800101-1234"},{"id":"country-se-02","entity":"se_identifiers","text":"Organisationsnummer 556000-4615"}]}

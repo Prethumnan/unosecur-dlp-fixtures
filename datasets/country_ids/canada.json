@@ -1,0 +1,1 @@
+{"id":"country-ca","category":"country_ids","synthetic":true,"expected_entities":["ca_sin"],"expected_match_count":2,"records":[{"id":"country-ca-01","entity":"ca_sin","text":"Canadian SIN 046-454-286"},{"id":"country-ca-02","entity":"ca_sin","text":"SIN 123 456 782"}]}

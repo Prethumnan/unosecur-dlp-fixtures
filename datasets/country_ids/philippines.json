@@ -1,0 +1,1 @@
+{"id":"country-ph","category":"country_ids","synthetic":true,"expected_entities":["ph_tin"],"expected_match_count":2,"records":[{"id":"country-ph-01","entity":"ph_tin","text":"Philippines TIN 123-456-789-000"},{"id":"country-ph-02","entity":"ph_tin","text":"TIN 123456789"}]}
