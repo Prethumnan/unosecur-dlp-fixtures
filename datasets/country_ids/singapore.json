@@ -1,0 +1,1 @@
+{"id":"country-sg","category":"country_ids","synthetic":true,"expected_entities":["nric","fin","uen"],"expected_match_count":3,"records":[{"id":"country-sg-01","entity":"sg_identifiers","text":"NRIC S1234567D"},{"id":"country-sg-02","entity":"sg_identifiers","text":"FIN G1234567N"},{"id":"country-sg-03","entity":"sg_identifiers","text":"UEN 201912345A"}]}
