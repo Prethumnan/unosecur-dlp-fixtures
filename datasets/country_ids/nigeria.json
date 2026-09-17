@@ -1,0 +1,1 @@
+{"id":"country-ng","category":"country_ids","synthetic":true,"expected_entities":["ng_nin","ng_vehicle_registration"],"expected_match_count":2,"records":[{"id":"country-ng-01","entity":"ng_identifiers","text":"Nigerian NIN 12345678901"},{"id":"country-ng-02","entity":"ng_identifiers","text":"Vehicle plate ABC-123-XY"}]}

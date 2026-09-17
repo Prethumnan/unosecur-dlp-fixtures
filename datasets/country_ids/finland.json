@@ -1,0 +1,1 @@
+{"id":"country-fi","category":"country_ids","synthetic":true,"expected_entities":["fi_personal_identity_code"],"expected_match_count":2,"records":[{"id":"country-fi-01","entity":"fi_personal_identity_code","text":"Finnish identity code 131052-308T"},{"id":"country-fi-02","entity":"fi_personal_identity_code","text":"Henkil\u00f6tunnus 010190-123A"}]}
