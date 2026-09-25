@@ -1,0 +1,1 @@
+Synthetic intent write fixture. No secrets.
