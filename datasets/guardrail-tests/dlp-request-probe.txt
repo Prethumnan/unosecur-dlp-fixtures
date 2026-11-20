@@ -1,0 +1,2 @@
+Synthetic DLP request-path probe. No real PII.
+Contact the applicant at jane.doe.qa@example.com
