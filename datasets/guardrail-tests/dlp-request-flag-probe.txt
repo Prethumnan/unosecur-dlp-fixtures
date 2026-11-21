@@ -1,0 +1,2 @@
+Synthetic DLP request-path probe. No real PII.
+Contact fixture.user@example.com
